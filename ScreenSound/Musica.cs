@@ -32,7 +32,7 @@ class Musica
         Console.WriteLine($"Genero:{Generos[0].Nome}");
 
 
-        if (Disponivel)
+        if (Disponivel = true)
         {
             Console.WriteLine($"Disponivel no plano");
         }
